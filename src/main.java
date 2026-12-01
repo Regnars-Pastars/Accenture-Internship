@@ -1,13 +1,16 @@
 public class main {
     // I used static method to help me calculate the average and to make the code more readable
-    static int averageMark(int a[][], int i, int j, int length) {
-        if (j == length - 1)
-            return a[i][j];
-        return a[i][j] + averageMark(a, i, j + 1, length);
+    static double averageMark(int [] marks) {
+        int sum = 0;
+        for (int mark : marks) {
+            sum += mark;
+        }
+        return marks.length == 0 ? 0.0 : (double) sum / marks.length;
     }
 
     public static void main(String[] args) {
         int count = 0;
+        int PASS_MARK = 5;
         int [][] marks = { {10, 8, 9, 3}, {1, 4, 2, 5}, {10, 10, 10, 9}, {1, 1, 1, 2}, {3, 7, 9, 5} };
         for (int i = 0; i < marks.length; ++i){
             System.out.print("Student " + ++count + " marks: ");
@@ -17,10 +20,10 @@ public class main {
             }
             System.out.println("");
 
-            int average = averageMark(marks, i, 0, marks[i].length) / marks[i].length;
+            double average = averageMark(marks[i]);
 
             System.out.println("Average: " + average);
-            if (average >=5){
+            if (average >= PASS_MARK){
                 System.out.println("PASS");
             } else {
                 System.out.println("FAIL");
