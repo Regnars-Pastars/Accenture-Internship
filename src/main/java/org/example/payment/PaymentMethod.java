@@ -18,4 +18,9 @@ public abstract class PaymentMethod {
     public String getProviderName() {
         return providerName;
     }
+
+
+    public double getBalance() {
+        return 0;
+    }
 }

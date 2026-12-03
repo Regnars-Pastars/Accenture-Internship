@@ -15,6 +15,14 @@ public class OrderItem {
         return price * quantity;
     }
 
+    public int getQuantity() {
+        return quantity;
+    }
+
+    public double getPrice() {
+        return price;
+    }
+
     @Override
     public String toString(){
         return name + " x" + quantity + " = " + calculateTotal();
