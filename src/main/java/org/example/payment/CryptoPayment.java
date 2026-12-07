@@ -16,6 +16,16 @@ public class CryptoPayment extends PaymentMethod {
 
     @Override
     public PaymentResult processPayment(double amount) {
+        if (wallet == null || wallet.isBlank()){
+            return new PaymentResult(false, "Crypto wallet is needed");
+        }
+        if (password == null || password.isBlank()){
+            return new PaymentResult(false, "Enter a password");
+        }
+        if (balance < amount || !Double.isFinite(amount)) {
+            return new PaymentResult(false, "Insufficient funds");
+        }
+        amount = (double) Math.round(amount * 100) / 100;
         return new PaymentResult(true, "Paid " + amount + " using Crypto wallet");
     }
 }

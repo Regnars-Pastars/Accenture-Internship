@@ -1,5 +1,6 @@
 package org.example.model;
 
+import org.example.config.AppConfig;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -8,6 +9,10 @@ public class Order {
     private final List<OrderItem> items;
     private OrderStatus status;
     private Discount discount = new NoDiscount();
+
+    public String getDiscountCode() {
+        return discount.getCode();
+    }
 
     public Order(Builder builder) {
         this.customerName = builder.customerName;
@@ -27,7 +32,9 @@ public class Order {
         double price = items.stream()
                 .mapToDouble(item -> item.getPrice() * item.getQuantity())
                 .sum();
-        return discount.apply(price);
+        double discountedPrice = discount.apply(price);
+        double tax = discountedPrice * AppConfig.getInstance().getTaxRate();
+        return discountedPrice + tax;
     }
 
     public void markAsPaid(){

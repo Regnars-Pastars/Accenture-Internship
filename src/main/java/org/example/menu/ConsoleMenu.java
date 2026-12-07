@@ -9,8 +9,8 @@ import org.example.payment.PaymentMethodFactory;
 import org.example.payment.PaymentProcessor;
 import org.example.model.FixedAmountDiscount;
 import org.example.model.PercentageDiscount;
-import org.example.model.Discount;
 import org.example.model.NoDiscount;
+import org.example.model.VipDiscount;
 
 import java.util.Scanner;
 
@@ -35,6 +35,7 @@ public class ConsoleMenu {
                 case 2 -> addItem();
                 case 3 -> viewOrder();
                 case 4 -> payOrder();
+                case 5 -> selectDiscount();
                 case 0 -> running = false;
                 default -> System.out.println("Invalid option");
             }
@@ -56,6 +57,10 @@ public class ConsoleMenu {
     private void createOrder(){
         System.out.println("Customer name:");
         String customerName = scanner.nextLine();
+        if  (customerName.isBlank()){
+            System.out.println("Customer name cannot be empty!");
+            return;
+        }
 
         currentOrder = Order.builder()
                 .customerName(customerName)
@@ -65,7 +70,7 @@ public class ConsoleMenu {
 
     private void addItem(){
         if (currentOrder == null){
-            System.out.println("Please enter an order number!");
+            System.out.println("Create an order first!");
             return;
         }
 
@@ -73,17 +78,26 @@ public class ConsoleMenu {
         String itemName = scanner.nextLine();
 
         System.out.println("Price:");
-        double price = Double.parseDouble(scanner.nextLine());
+        double price;
+        try {
+            price = Double.parseDouble(scanner.nextLine());
+        } catch (NumberFormatException e){
+            System.out.println("Enter a valid price!😊");
+            return;
+        }
 
         System.out.println("Quantity:");
-        int quantity = Integer.parseInt(scanner.nextLine());
-        if (price <= 0 || quantity <= 0){
-            System.out.println("Invalid price or quantity! They should be greater than zero.");
+        int quantity;
+        try {
+            quantity = Integer.parseInt(scanner.nextLine());
+        } catch (NumberFormatException e){
+            System.out.println("Enter a valid quantity!😊");
             return;
         }
 
         currentOrder.addItem(new OrderItem(itemName, price, quantity));
         System.out.println("Item added to order");
+
     }
 
     private void viewOrder(){
@@ -100,7 +114,8 @@ public class ConsoleMenu {
             System.out.println("- " + item);
         }
 
-        System.out.println("Total: " + currentOrder.calculateTotal());
+        System.out.println("Discount: " + currentOrder.getDiscountCode());
+        System.out.println("Total + Tax(21%): " + currentOrder.calculateTotal() + " " + AppConfig.getInstance().getCurrency());
     }
 
     private void payOrder(){
@@ -108,8 +123,6 @@ public class ConsoleMenu {
             System.out.println("There is no order to pay for!");
             return;
         }
-
-        selectDiscount();
 
         System.out.println("""
                 Select payment method:
@@ -135,11 +148,16 @@ public class ConsoleMenu {
     }
 
     private void selectDiscount(){
+        if (currentOrder == null || currentOrder.isPaid()){
+            System.out.println("Cannot apply discount to orders who are paid or empty");
+            return;
+        }
         System.out.println("""
                 Select discount:
                 1. No discount
                 2. Percentage discount
                 3. Fixed amount discount
+                4. VIP customer discount
                 """);
 
         int option = Integer.parseInt(scanner.nextLine());
@@ -158,6 +176,10 @@ public class ConsoleMenu {
                 currentOrder.applyDiscount(new FixedAmountDiscount("fixed", amount));
                 System.out.println("Discount applied successfully! Thank you!");
                 break;
+            case 4:
+                currentOrder.applyDiscount(new VipDiscount());
+                System.out.println("VIP discount applied successfully! Thank you!");
+                break;
             default:
                 System.out.println("Invalid discount option");
                 break;
@@ -165,7 +187,7 @@ public class ConsoleMenu {
     }
 
     private PaymentMethod createCreditCardPayment(){
-        System.out.println("Card number:");
+        System.out.println("Card number(length = 16):");
         String cardNumber = scanner.nextLine();
 
         System.out.println("Card holder name:");
@@ -207,7 +229,7 @@ public class ConsoleMenu {
         System.out.println("Balance:");
         double balance = Double.parseDouble(scanner.nextLine());
 
-        return PaymentMethodFactory.createApplePayment(email, cardNumber, balance);
+        return PaymentMethodFactory.createApplePayPayment(email, cardNumber, balance);
     }
 
     private PaymentMethod createCryptoPayment(){
@@ -228,6 +250,7 @@ public class ConsoleMenu {
                 2. Add item to order
                 3. View order
                 4. Pay order
+                5. Add discount
                 0. Exit
                 """);
     }

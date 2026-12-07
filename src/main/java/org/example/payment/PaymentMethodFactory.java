@@ -5,7 +5,7 @@ public class PaymentMethodFactory {
         return new CreditCardPayment(cardNumber,cardHolderName,balance);
     }
 
-    public static PaymentMethod createApplePayment(String email, String cardNumber, double balance){
+    public static PaymentMethod createApplePayPayment(String email, String cardNumber, double balance){
         return new ApplePayPayment(email, cardNumber, balance);
     }
 

@@ -4,6 +4,7 @@ import org.example.model.Order;
 import org.example.model.PaymentResult;
 
 public class PaymentProcessor {
+    private final Fees fees = new InternalTransactionFees();
     public PaymentResult process(Order order, PaymentMethod paymentMethod){
         if (order.isPaid()) {
             System.out.println("Order has been paid");
@@ -14,7 +15,10 @@ public class PaymentProcessor {
             return new PaymentResult(false, "ERROR");
         }
 
-        PaymentResult result = paymentMethod.pay(order.calculateTotal());
+        double total = order.calculateTotal();
+        double fee = fees.calculateFee(total);
+        double finalAmount = total + fee;
+        PaymentResult result = paymentMethod.pay(finalAmount);
 
         if(result.isSuccessful()){
             order.markAsPaid();

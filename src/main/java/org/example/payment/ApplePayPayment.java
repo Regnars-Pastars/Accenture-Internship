@@ -15,7 +15,20 @@ public class ApplePayPayment extends PaymentMethod {
     }
 
     @Override
-    public PaymentResult processPayment(double amount) {
+    public PaymentResult processPayment(double amount){
+        if (email == null || email.isBlank()) {
+            return new PaymentResult(false, "Enter a valid email");
+        }
+        if (cardNumber == null || cardNumber.isBlank()) {
+            return new PaymentResult(false, "Enter a valid card number");
+        }
+        if (!email.contains("@")) {
+            return new PaymentResult(false, "Enter a valid email");
+        }
+        if (balance < amount || !Double.isFinite(amount)){
+            return new PaymentResult(false, "Insufficient funds");
+    }
+        amount = (double) Math.round(amount * 100) / 100;
         return new PaymentResult(true, "Paid " + amount + " using ApplePay");
     }
 }

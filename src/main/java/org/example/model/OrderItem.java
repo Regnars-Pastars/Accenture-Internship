@@ -6,6 +6,16 @@ public class OrderItem {
     private final int quantity;
 
     public OrderItem(String name, double price, int quantity) {
+        if (name == null || name.isBlank()) {
+            throw new IllegalArgumentException("Name cannot be empty!");
+        }
+        if  (price <= 0 || !Double.isFinite(price)) {
+            throw new IllegalArgumentException("Price must be > than 0!");
+        }
+        if (quantity <= 0) {
+            throw new IllegalArgumentException("Quantity must be > than 0!");
+        }
+
         this.name = name;
         this.price = price;
         this.quantity = quantity;

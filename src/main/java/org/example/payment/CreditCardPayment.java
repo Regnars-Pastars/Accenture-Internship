@@ -17,9 +17,19 @@ public class CreditCardPayment extends PaymentMethod {
 
     @Override
     public PaymentResult processPayment(double amount) {
-        if (amount < 0){
-            return new PaymentResult(false, "Amount must be > 0");
+        if (cardNumber == null || cardNumber.isBlank()) {
+            return new PaymentResult(false, "Enter a valid card number");
         }
+        if (cardHolderName == null || cardHolderName.isBlank()) {
+            return new PaymentResult(false, "Enter a valid card holder name");
+        }
+        if (cardNumber.length() < 16) {
+            return new PaymentResult(false, "Enter a valid card number");
+        }
+        if (balance < amount || !Double.isFinite(amount)){
+            return new PaymentResult(false, "Insufficient funds");
+        }
+        amount = (double) Math.round(amount * 100) / 100;
         return new PaymentResult(true, "Paid " + amount + "$ using credit card ending with " + cardNumber.substring(cardNumber.length() - 4));
     }
 }
