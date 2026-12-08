@@ -17,7 +17,7 @@ public class GiftCardPayment extends PaymentMethod{
         if (code == null || code.isBlank()){
             return new PaymentResult(false, "Enter a code");
         }
-        if (balance < amount || !Double.isFinite(amount)){
+        if (balance < amount || !Double.isFinite(amount) || amount <= 0){
             return new  PaymentResult(false, "Insufficient funds");
         }
         amount = (double) Math.round(amount * 100) / 100;

@@ -13,12 +13,15 @@ import org.example.model.NoDiscount;
 import org.example.model.VipDiscount;
 
 import java.util.Scanner;
+import java.util.ArrayList;
+import java.util.List;
 
 public class ConsoleMenu {
     private final Scanner scanner = new Scanner(System.in);
     private final PaymentProcessor paymentProcessor = new PaymentProcessor();
 
     private Order currentOrder;
+    private final List<Order> orderHistory = new ArrayList<>();
 
     public void start(){
         AppConfig config = AppConfig.getInstance();
@@ -36,6 +39,7 @@ public class ConsoleMenu {
                 case 3 -> viewOrder();
                 case 4 -> payOrder();
                 case 5 -> selectDiscount();
+                case 6 -> viewOrderHistory();
                 case 0 -> running = false;
                 default -> System.out.println("Invalid option");
             }
@@ -76,6 +80,10 @@ public class ConsoleMenu {
 
         System.out.println("Item name:");
         String itemName = scanner.nextLine();
+        if (!itemName.matches("[a-zA-Z]+")){
+            System.out.println("Enter a valid item!");
+            return;
+        }
 
         System.out.println("Price:");
         double price;
@@ -118,6 +126,32 @@ public class ConsoleMenu {
         System.out.println("Total + Tax(21%): " + currentOrder.calculateTotal() + " " + AppConfig.getInstance().getCurrency());
     }
 
+    private void viewOrderHistory() {
+        if (orderHistory.isEmpty()){
+            System.out.println("There is no saved order to show");
+            return;
+        }
+
+        double totalSum = 0;
+
+        System.out.println("======Completed orders======");
+
+        for (Order order : orderHistory) {
+            System.out.println("Customer: " + order.getCustomerName());
+            System.out.println("Items:");
+
+            for (OrderItem item : order.getItems()){
+                System.out.println("- " + item);
+            }
+
+            System.out.println("Total + Tax(21%): " + order.calculateTotal() + " " + AppConfig.getInstance().getCurrency());
+            System.out.println("-----------------------------");
+
+            totalSum += order.calculateTotal();
+        }
+        System.out.println("Total spent: " + totalSum);
+    }
+
     private void payOrder(){
         if (currentOrder == null){
             System.out.println("There is no order to pay for!");
@@ -145,6 +179,10 @@ public class ConsoleMenu {
 
         PaymentResult result = paymentProcessor.process(currentOrder, paymentMethod);
         System.out.println(result.getMessage());
+        if (result.isSuccessful()){
+            orderHistory.add(currentOrder);
+            System.out.println("Order has been saved to 'Order History'");
+        }
     }
 
     private void selectDiscount(){
@@ -168,11 +206,19 @@ public class ConsoleMenu {
                 break;
             case 2:
                 double percentage = readDouble("Enter discount percentage: ");
+                if (percentage <= 0){
+                    System.out.println("Enter a valid discount percentage!");
+                    break;
+                }
                 currentOrder.applyDiscount(new PercentageDiscount("percentage", percentage));
                 System.out.println("Discount applied successfully! Thank you!");
                 break;
             case 3:
                 double amount = readDouble("Enter discount amount: ");
+                if (amount <= 0) {
+                    System.out.println("Enter  a valid discount amount!");
+                    break;
+                }
                 currentOrder.applyDiscount(new FixedAmountDiscount("fixed", amount));
                 System.out.println("Discount applied successfully! Thank you!");
                 break;
@@ -223,7 +269,7 @@ public class ConsoleMenu {
         System.out.println("Email:");
         String email = scanner.nextLine();
 
-        System.out.println("Card number:");
+        System.out.println("Card number(lenght = 16):");
         String cardNumber = scanner.nextLine();
 
         System.out.println("Balance:");
@@ -251,6 +297,7 @@ public class ConsoleMenu {
                 3. View order
                 4. Pay order
                 5. Add discount
+                6. Order History
                 0. Exit
                 """);
     }

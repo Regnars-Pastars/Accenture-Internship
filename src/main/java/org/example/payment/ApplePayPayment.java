@@ -19,13 +19,13 @@ public class ApplePayPayment extends PaymentMethod {
         if (email == null || email.isBlank()) {
             return new PaymentResult(false, "Enter a valid email");
         }
-        if (cardNumber == null || cardNumber.isBlank()) {
+        if (cardNumber == null || cardNumber.isBlank() || cardNumber.length() < 16) {
             return new PaymentResult(false, "Enter a valid card number");
         }
         if (!email.contains("@")) {
             return new PaymentResult(false, "Enter a valid email");
         }
-        if (balance < amount || !Double.isFinite(amount)){
+        if (balance < amount || !Double.isFinite(amount) || amount <= 0) {
             return new PaymentResult(false, "Insufficient funds");
     }
         amount = (double) Math.round(amount * 100) / 100;
