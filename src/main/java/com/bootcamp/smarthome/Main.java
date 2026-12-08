@@ -50,7 +50,7 @@ public class Main {
         controller.sendCommand("LIGHT_03 TURN_ON");
 
         System.out.println("\n=== Scenario 5: Unlock with correct PIN ===");
-        // Direct call to validatePin() to demonstrate intended correct behaviour
+        // Direct call to validatePin() to demonstrate intended correct behavior
         // (going through sendCommand() would strip the PIN via BUG-LG-2).
         Device foundLock = controller.findDevice("LOCK_01");
         SmartLock frontDoor = (SmartLock) foundLock;

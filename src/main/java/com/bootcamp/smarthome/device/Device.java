@@ -24,7 +24,7 @@ public abstract class Device {
     }
 
     // -------------------------------------------------------------------------
-    // Abstract behaviour — each device type handles its own commands
+    // Abstract behavior — each device type handles its own commands
     // -------------------------------------------------------------------------
 
     /**
