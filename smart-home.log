@@ -1,0 +1,543 @@
+2026-12-09 02:12:53 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:12:53 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:12:53 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:12:53 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:12:53 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:12:53 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:12:53 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:12:53 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:13:40 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:13:40 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:13:40 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:13:40 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:13:40 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:13:40 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:13:40 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:13:40 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:15:13 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:15:13 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:15:13 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:15:13 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:15:13 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:15:13 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:15:13 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:15:13 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:16:59 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:16:59 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:16:59 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:16:59 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:16:59 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:16:59 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:16:59 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:16:59 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:16:59 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:16:59 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:16:59 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:16:59 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:16:59 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:61)
+2026-12-09 02:17:26 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:17:26 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:17:26 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:61)
+2026-12-09 02:18:22 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:18:22 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:18:22 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:18:22 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:18:22 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:18:22 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:18:22 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:18:22 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:18:22 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:18:22 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:18:22 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:18:22 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:18:22 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:61)
+2026-12-09 02:19:59 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:19:59 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:19:59 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:19:59 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:19:59 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:19:59 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:19:59 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:19:59 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:19:59 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:19:59 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:19:59 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:19:59 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:19:59 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:61)
+2026-12-09 02:20:16 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:20:16 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:20:16 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:20:16 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:20:16 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:20:16 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:20:16 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:20:16 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:20:16 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:20:16 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:20:16 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:20:16 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:20:16 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:61)
+2026-12-09 02:23:19 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:23:19 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:23:19 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:23:19 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:23:19 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:23:19 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:23:19 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:23:19 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:23:19 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:23:19 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:23:19 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:23:19 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:23:19 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:63)
+2026-12-09 02:25:45 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:25:45 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:25:45 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:25:45 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:25:45 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:25:45 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:25:45 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:25:45 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:25:45 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:25:45 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:25:45 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:25:45 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:25:45 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:62)
+2026-12-09 02:25:45 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:27:36 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:27:36 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:27:36 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:27:36 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:27:36 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:27:36 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:27:36 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:27:36 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:27:36 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:27:36 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:27:36 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:27:36 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:27:36 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:27:36 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:28:46 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:28:46 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:28:46 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:28:46 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:28:46 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:28:46 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:28:46 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:28:46 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:28:46 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:28:46 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:28:46 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:28:46 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:28:46 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:28:46 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:29:15 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:29:15 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:29:15 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:29:15 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:29:15 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:29:15 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:29:15 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:29:15 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:29:15 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:29:15 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:29:15 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:29:15 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:29:15 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:29:15 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:31:24 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:31:24 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:31:24 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:31:24 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:31:24 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:31:24 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:31:24 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:31:24 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:31:24 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:31:24 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:31:24 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:31:24 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:31:24 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:31:24 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:32:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:32:25 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:32:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:32:25 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:32:25 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:32:25 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:32:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:32:25 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:32:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:32:25 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:32:25 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:32:25 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:32:25 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:32:25 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:36:18 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:36:18 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:36:18 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:36:18 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:36:18 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:36:18 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:36:18 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:36:18 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:36:18 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:36:18 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:36:18 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:36:18 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:36:18 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:36:18 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:36:49 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:36:49 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:36:49 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:36:49 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:36:49 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:36:49 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:36:49 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:36:49 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:36:49 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:36:49 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:36:49 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:36:49 INFO  c.b.s.controller.HomeController - Device |LOCK_02| command sent
+2026-12-09 02:36:49 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:38:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:38:25 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:38:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:38:25 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:38:25 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:38:25 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:38:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:38:25 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:38:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:38:25 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:38:25 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:38:25 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:38:25 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:38:25 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:38:58 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:38:58 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:38:58 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:38:58 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:38:58 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:38:58 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:38:58 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:38:58 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:38:58 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:38:58 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:38:58 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:38:58 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:38:58 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:38:58 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:39:16 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:39:16 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:39:16 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:39:16 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:39:16 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:39:16 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:39:16 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:39:16 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:39:16 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:39:16 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:39:16 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:39:16 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:39:16 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:39:16 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:40:08 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:40:22 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:40:22 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:40:22 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:40:22 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:40:22 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:40:22 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:40:22 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:40:22 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:40:22 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:40:22 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:40:22 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:40:22 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:40:22 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:40:22 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 02:40:45 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 02:40:45 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:40:45 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 02:40:45 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 02:40:45 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 02:40:45 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 02:40:45 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 02:40:45 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 02:40:45 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 02:40:45 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 02:40:45 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 02:40:45 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 02:40:45 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 02:40:45 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 22:22:32 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 22:22:32 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 22:22:32 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 22:22:32 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 22:22:32 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 22:22:32 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 22:22:32 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 22:22:32 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 22:22:32 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 22:22:32 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 22:22:32 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 22:22:32 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 22:22:32 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 22:22:32 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 22:32:51 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 22:32:51 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 22:32:51 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 22:33:53 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 22:33:53 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 22:33:53 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 22:33:53 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 22:33:53 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 22:33:53 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 22:33:53 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 22:33:53 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 22:33:53 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 22:33:53 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 22:33:53 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 22:33:53 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 22:33:53 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 22:33:53 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 22:34:05 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 22:34:05 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 22:34:05 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 22:34:05 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 22:34:05 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 22:34:05 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 22:34:05 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 22:34:27 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 22:34:27 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 22:34:38 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 22:34:38 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 22:34:38 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 22:34:38 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 22:34:38 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 22:34:38 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 22:34:38 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 22:34:38 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 22:34:38 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 22:34:38 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 22:34:38 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 22:34:38 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 22:34:38 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 22:34:38 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 23:11:44 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 23:11:44 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:11:44 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 23:11:44 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 23:11:44 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 23:11:44 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 23:11:44 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 23:11:44 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:11:44 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 23:11:44 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 23:11:44 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |null|
+2026-12-09 23:11:44 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 23:11:44 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 23:11:44 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |null|
+2026-12-09 23:20:01 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 23:20:01 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:20:01 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 23:20:01 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 23:20:01 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 23:20:01 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 23:20:01 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 23:20:01 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:20:01 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 23:20:01 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 23:20:01 ERROR c.b.s.controller.HomeController - ERROR processing command |LIGHT_03 TURN_ON| for device |LIGHT_03|
+com.bootcamp.smarthome.exception.HomeAutomationException: Offline device: LIGHT_03
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:91)
+	at com.bootcamp.smarthome.Main.main(Main.java:56)
+2026-12-09 23:21:26 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |null|
+2026-12-09 23:21:26 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:21:26 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |null|
+2026-12-09 23:21:26 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 23:21:26 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |null|
+2026-12-09 23:21:26 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 23:21:26 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |null|
+2026-12-09 23:21:26 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:21:26 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |null|
+2026-12-09 23:21:26 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 23:21:26 ERROR c.b.s.controller.HomeController - ERROR processing command |LIGHT_03 TURN_ON| for device |LIGHT_03|
+com.bootcamp.smarthome.exception.HomeAutomationException: Offline device: LIGHT_03
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:91)
+	at com.bootcamp.smarthome.Main.main(Main.java:56)
+2026-12-09 23:23:43 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |LIGHT_01|
+2026-12-09 23:23:43 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:23:43 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |LIGHT_02|
+2026-12-09 23:23:43 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 23:23:43 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |THERMO_01|
+2026-12-09 23:23:43 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 23:23:43 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |LIGHT_01|
+2026-12-09 23:23:43 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:23:43 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |LIGHT_03|
+2026-12-09 23:23:43 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 23:23:43 ERROR c.b.s.controller.HomeController - ERROR processing command |LIGHT_03 TURN_ON| for device |LIGHT_03|
+com.bootcamp.smarthome.exception.HomeAutomationException: Offline device: LIGHT_03
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:91)
+	at com.bootcamp.smarthome.Main.main(Main.java:56)
+2026-12-09 23:29:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |LIGHT_01|
+2026-12-09 23:29:25 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:29:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |LIGHT_02|
+2026-12-09 23:29:25 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 23:29:25 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |THERMO_01|
+2026-12-09 23:29:25 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 23:29:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |LIGHT_01|
+2026-12-09 23:29:25 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:29:25 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |LIGHT_03|
+2026-12-09 23:29:25 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 23:29:25 ERROR c.b.s.controller.HomeController - ERROR processing command |LIGHT_03 TURN_ON| for device |LIGHT_03|
+com.bootcamp.smarthome.exception.DeviceOfflineException: Offline device: LIGHT_03
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:92)
+	at com.bootcamp.smarthome.Main.main(Main.java:56)
+2026-12-09 23:32:40 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 TURN_ON| for device |LIGHT_01|
+2026-12-09 23:32:40 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:32:40 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_02 TURN_ON| for device |LIGHT_02|
+2026-12-09 23:32:40 INFO  c.b.s.controller.HomeController - Device |LIGHT_02| command sent
+2026-12-09 23:32:40 DEBUG c.b.s.controller.HomeController - Received command |THERMO_01 SET_TEMP 22.5| for device |THERMO_01|
+2026-12-09 23:32:40 INFO  c.b.s.controller.HomeController - Device |THERMO_01| command sent
+2026-12-09 23:32:40 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_01 SET_BRIGHTNESS 80| for device |LIGHT_01|
+2026-12-09 23:32:40 INFO  c.b.s.controller.HomeController - Device |LIGHT_01| command sent
+2026-12-09 23:32:40 DEBUG c.b.s.controller.HomeController - Received command |LIGHT_03 TURN_ON| for device |LIGHT_03|
+2026-12-09 23:32:40 WARN  c.b.s.controller.HomeController - WARNING: Device |LIGHT_03| is offline - command skipped.
+2026-12-09 23:32:40 INFO  c.b.s.controller.HomeController - Device |LIGHT_03| command sent
+2026-12-09 23:32:40 DEBUG c.b.s.controller.HomeController - Received command |LOCK_02 UNLOCK| for device |LOCK_02|
+2026-12-09 23:32:40 ERROR c.b.smarthome.device.SmartLock - SECURITY ALERT: Incorrect pin entered! for Back Door Lock.
+2026-12-09 23:32:40 ERROR c.b.s.controller.HomeController - ERROR processing command |LOCK_02 UNLOCK| for device |LOCK_02|
+com.bootcamp.smarthome.exception.InvalidCommandException: Invalid pin😒
+	at com.bootcamp.smarthome.device.SmartLock.validatePin(SmartLock.java:34)
+	at com.bootcamp.smarthome.device.SmartLock.executeCommand(SmartLock.java:51)
+	at com.bootcamp.smarthome.controller.HomeController.sendCommand(HomeController.java:93)
+	at com.bootcamp.smarthome.Main.main(Main.java:67)
+2026-12-09 23:32:40 DEBUG c.b.s.controller.HomeController - Received command |SENSOR_99 TURN_ON| for device |SENSOR_99|

@@ -1,6 +1,11 @@
 package com.bootcamp.smarthome.controller;
 
 import com.bootcamp.smarthome.device.Device;
+import com.bootcamp.smarthome.exception.DeviceNotFoundException;
+import com.bootcamp.smarthome.exception.DeviceOfflineException;
+import com.bootcamp.smarthome.exception.HomeAutomationException;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * Central hub that manages all registered smart devices.
@@ -52,7 +57,7 @@ public class HomeController {
                 return devices[i];
             }
         }
-        return null;
+        throw new DeviceNotFoundException("Device not found: " + deviceId);
     }
 
     // -------------------------------------------------------------------------
@@ -68,23 +73,35 @@ public class HomeController {
      *
      * @param fullCommand the full command string
      */
-    public void sendCommand(String fullCommand) {
+    public void sendCommand(String fullCommand) throws HomeAutomationException {
         String deviceId = CommandParser.extractDeviceId(fullCommand);
-        String command  = CommandParser.extractCommand(fullCommand);
+        try {
+            Logger.debug("Received command |{}| for device |{}|", fullCommand, deviceId);
+            deviceId = CommandParser.extractDeviceId(fullCommand);
+            String command  = CommandParser.extractCommand(fullCommand);
 
-        Device device = findDevice(deviceId);
+            Device device = findDevice(deviceId);
 
-        if (device == null) {
-            System.out.println("Device not found: " + deviceId);
-            return;
+            if (device == null) {
+                System.out.println("Device not found: " + deviceId);
+                return;
+            }
+
+            if (!device.isOnline()) {
+                Logger.warn("WARNING: Device |{}| is offline - command skipped.",  deviceId);
+            }
+            device.executeCommand(command);
+            Logger.info("Device |{}| command sent", deviceId);
+
+        } catch (DeviceNotFoundException e) {
+            Logger.warn("Offline device: " + deviceId);
+
+        } catch (HomeAutomationException e) {
+            Logger.error("ERROR processing command |{}| for device |{}|",  fullCommand, deviceId, e);
+            throw new HomeAutomationException("Command: " + fullCommand + "; failed for device: " + deviceId + ";");
+        } finally {
+            System.out.println("Command process ended for device: | " + deviceId + " |");
         }
-
-        if (!device.isOnline()) {
-            System.out.println("WARNING: Device '" + deviceId + "' is offline — command skipped.");
-            return;
-        }
-
-        device.executeCommand(command);
     }
 
     // -------------------------------------------------------------------------
@@ -97,6 +114,10 @@ public class HomeController {
         for (int i = 0; i < deviceCount; i++) {
             System.out.println("  " + devices[i]);
         }
+    }
+
+    private static final Logger Logger =  LoggerFactory.getLogger(HomeController.class); {
+
     }
 
     public int getDeviceCount() {
