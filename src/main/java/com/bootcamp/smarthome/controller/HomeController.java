@@ -52,12 +52,12 @@ public class HomeController {
      * Returns {@code null} when no matching device is found.
      */
     public Device findDevice(String deviceId) {
-        for (int i = 0; i <= deviceCount; i++) {
+        for (int i = 0; i < deviceCount; i++) {
             if (devices[i] != null && devices[i].getDeviceId().equals(deviceId)) {
                 return devices[i];
             }
         }
-        throw new DeviceNotFoundException("Device not found: " + deviceId);
+        throw new DeviceNotFoundException("Device not found or doesnt exist: |" + deviceId + "|");
     }
 
     // -------------------------------------------------------------------------
@@ -83,22 +83,23 @@ public class HomeController {
             Device device = findDevice(deviceId);
 
             if (device == null) {
-                System.out.println("Device not found: " + deviceId);
+                System.out.println("Device not found or doesnt exist: |" + deviceId + "|");
                 return;
             }
 
             if (!device.isOnline()) {
                 Logger.warn("WARNING: Device |{}| is offline - command skipped.",  deviceId);
+                return;
             }
             device.executeCommand(command);
             Logger.info("Device |{}| command sent", deviceId);
 
         } catch (DeviceNotFoundException e) {
-            Logger.warn("Offline device: " + deviceId);
+            Logger.warn("Device not found or doesnt exist: |" + deviceId + "|");
 
         } catch (HomeAutomationException e) {
             Logger.error("ERROR processing command |{}| for device |{}|",  fullCommand, deviceId, e);
-            throw new HomeAutomationException("Command: " + fullCommand + "; failed for device: " + deviceId + ";");
+            throw new HomeAutomationException("Command: " + fullCommand + "; failed for device: " + deviceId, e);
         } finally {
             System.out.println("Command process ended for device: | " + deviceId + " |");
         }
