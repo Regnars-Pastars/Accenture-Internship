@@ -5,7 +5,7 @@ import lv.bootcamp.shelter.model.Animal;
 import lv.bootcamp.shelter.service.data.ImportResult;
 
 import java.io.BufferedReader;
-import java.io.FileReader;
+import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -15,7 +15,6 @@ import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Set;
 
 @Slf4j
 public class CsvImportService {
@@ -25,9 +24,7 @@ public class CsvImportService {
 
         List<Animal> allAnimals = new ArrayList<>();
         int skippedCount = 0;
-        List<Integer> skippedLines = new ArrayList<>();
-        return new ImportResult(allAnimals, skippedCount, skippedLines);
-        BufferedReader in = new BufferedReader(new FileReader("intake.csv"));
+        List<Integer> skippedRows = new ArrayList<>();
         try (BufferedReader br = Files.newBufferedReader(inputPath, StandardCharsets.UTF_8)) {
             String header = br.readLine();
             String line;
@@ -46,7 +43,7 @@ public class CsvImportService {
                 if (parts[0].trim().isBlank()) {
                     log.warn("Invalid value: name cant be blank in line: {}", line);
                     skippedCount++;
-                    skippedLines.add(lines);
+                    skippedRows.add(lines);
                     continue;
                 }
                 name = parts[0].trim();
@@ -55,11 +52,11 @@ public class CsvImportService {
                 if (parts[1].trim().isBlank()) {
                     log.warn("Invalid value: species cant be blank in line: {}", line);
                     skippedCount++;
-                    skippedLines.add(lines);
+                    skippedRows.add(lines);
                     continue;
                 }
                 species = parts[1].trim();
-                
+
                 Integer age;
                 String ageLine = parts[2].trim();
                 if (ageLine.isBlank()) {
@@ -70,7 +67,7 @@ public class CsvImportService {
                     } catch (NumberFormatException e) {
                         log.warn("Invalid age |{}| in line: |{}|", ageLine, line);
                         skippedCount++;
-                        skippedLines.add(lines);
+                        skippedRows.add(lines);
                         continue;
                     }
                 }
@@ -82,7 +79,7 @@ public class CsvImportService {
                 } catch  (DateTimeParseException e) {
                     log.warn("Invalid date |{}| in line: |{}|",  parts[4].trim(), line);
                     skippedCount++;
-                    skippedLines.add(lines);
+                    skippedRows.add(lines);
                     continue;
                 }
 
@@ -90,7 +87,7 @@ public class CsvImportService {
                 allAnimals.add(animal);
                 log.info("Successfully imported animal named: |{}|!🎉", name);
             }
-        } catch (IOException e) {
+        } catch (FileNotFoundException e) {
             throw new RuntimeException(e);
         }
         // TODO Step 1:
@@ -101,6 +98,6 @@ public class CsvImportService {
         // 5) Parse intakeDate using DateTimeFormatter. done
         // 6) Map each row to Animal object. done
 
-        return new ImportResult(allAnimals, skippedCount, skippedLines);
+        return new ImportResult(allAnimals, skippedCount, skippedRows);
     }
 }
