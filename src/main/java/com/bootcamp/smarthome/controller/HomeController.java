@@ -89,7 +89,12 @@ public class HomeController {
 
             if (!device.isOnline()) {
                 Logger.warn("WARNING: Device |{}| is offline - command skipped.",  deviceId);
-                return;
+                try {
+                    throw new DeviceOfflineException("Device is offline");
+                } catch (DeviceOfflineException e) {
+                    Logger.warn("Device |{}| is offline",  deviceId);
+                    return;
+                }
             }
             device.executeCommand(command);
             Logger.info("Device |{}| command sent", deviceId);
