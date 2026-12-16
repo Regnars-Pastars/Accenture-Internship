@@ -26,7 +26,7 @@ public class ShelterAnalyticsService {
                 .toList();
 
         TreeMap<String, String> vaccinatedPerSpecie = allAnimals.stream()
-                .collect(Collectors.groupingBy(Animal::getSpecies, TreeMap::new, Collectors.collectingAndThen(Collectors.partitioningBy(Animal::isVaccinated, Collectors.counting()), counts -> counts.getOrDefault(true, 0L) + "/" + counts.getOrDefault(false, 0L))));
+                .collect(Collectors.groupingBy(Animal::getSpecies, TreeMap::new, Collectors.collectingAndThen(Collectors.partitioningBy(Animal::isVaccinated, Collectors.counting()), counts -> counts.getOrDefault(true, 0L) + " |vaccinated|, " + counts.getOrDefault(false, 0L) + " |not-vaccinated|")));
 
         Map<String, Animal> oldestAnimalPerSpecie = allAnimals.stream()
                 .filter(animal -> animal.getOptionalAge().isPresent())

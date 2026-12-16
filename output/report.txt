@@ -1,0 +1,26 @@
+====Shelter intake report====
+Date: 2026-12-16
+Total imported: 32
+Total skipped: 5
+
+====Unique species====
+Bird, Cat, Dog, Rabbit
+
+====Per-species breakdown====
+Bird:    6 total, 2 |vaccinated|, 4 |not-vaccinated|
+Cat:     8 total, 7 |vaccinated|, 1 |not-vaccinated|
+Dog:     11 total, 10 |vaccinated|, 1 |not-vaccinated|
+Rabbit:  7 total, 3 |vaccinated|, 4 |not-vaccinated|
+
+====Oldest per species====
+Bird:    Charlie (age 4)
+Cat:     Cleo (age 5)
+Dog:     Shadow (age 9)
+Rabbit:  Gizmo (age 5)
+
+====Needs Vet input====
+Pepper(Bird)
+Leo(Cat)
+Milo(Dog)
+
+Invalid Rows: 7, 8, 33, 34, 35

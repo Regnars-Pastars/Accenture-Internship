@@ -14,7 +14,6 @@ public class ShelterCsvApplication {
 
     public static void main(String[] args) throws IOException {
         Path inputPath = Path.of("src", "main", "resources", "data", "intake.csv");
-        Path outputPath = Path.of("output", "upload-report.txt");
 
         CsvImportService importService = new CsvImportService();
         ShelterAnalyticsService analyticsService = new ShelterAnalyticsService();

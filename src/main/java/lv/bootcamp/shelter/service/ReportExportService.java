@@ -1,18 +1,14 @@
 package lv.bootcamp.shelter.service;
 
 import lv.bootcamp.shelter.model.Animal;
-import lv.bootcamp.shelter.service.data.ImportResult;
 import lv.bootcamp.shelter.service.data.ShelterReportData;
 
 import java.io.BufferedWriter;
-import java.io.FileWriter;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.nio.file.StandardOpenOption;
 import java.time.LocalDate;
-import java.util.ArrayList;
 import java.util.List;
 
 public class ReportExportService {
@@ -21,10 +17,9 @@ public class ReportExportService {
 
         for (ShelterReportData reportData : reportDataList) {
             List<Animal> allAnimals = reportData.importResult().allAnimals();
-        }
-        try (BufferedWriter bw = Files.newBufferedWriter(Path.of("intake.csv"), StandardCharsets.UTF_8)) {
+
+        try (BufferedWriter bw = Files.newBufferedWriter(Path.of("output", "report.txt"), StandardCharsets.UTF_8)) {
             bw.write("====Shelter intake report====");
-            bw.newLine();
             bw.newLine();
             bw.write("Date: " + LocalDate.now());
             bw.newLine();
@@ -35,28 +30,20 @@ public class ReportExportService {
             bw.newLine();
             bw.write("====Unique species====");
             bw.newLine();
-            bw.newLine();
             bw.write(getUniqueSpecies(reportData));
+            bw.newLine();
             bw.newLine();
             writeSpeciesBreakdown(bw, reportData);
             bw.newLine();
             writeOldest(bw, reportData);
             bw.newLine();
             writeAnimalsNeedingVetInput(bw, reportData);
+            bw.newLine();
             writeSkippedRows(bw, reportData);
         } catch (IOException e) {
             throw new RuntimeException(e);
         }
-
-        // TODO Step 4:
-        // 1) Write upload-report.txt in required format.
-        // 2) Include generated date, imported/skipped totals.
-        // 3) Include unique species and per-species breakdown.
-        // 4) Include oldest animal per species.
-        // 5) Include animalsNeedingVetInput as name(species), name2(species2).
-        // 6) Use UTF-8 and try-with-resources.
-
-        throw new UnsupportedOperationException("TODO: implement report export");
+    }
     }
     private String getUniqueSpecies(ShelterReportData reportData) {
         return String.join(", ", reportData.uniqueSpecies());
@@ -70,7 +57,7 @@ public class ReportExportService {
             List<Animal> speciesAnimals = reportData.animalsBySpecies().getOrDefault(species, List.of());
             int total = speciesAnimals.size();
             String vaccinatedOutOfTotal = reportData.vaccinatedPerSpecie().getOrDefault(species, "0/0");
-            String line = String.format("%-8s %d total, %s vaccinated", species + ":", total, vaccinatedOutOfTotal);
+            String line = String.format("%-8s %d total, %s", species + ":", total, vaccinatedOutOfTotal);
             bw.write(line);
             bw.newLine();
         }
@@ -97,6 +84,9 @@ public class ReportExportService {
 
     private void writeSkippedRows(BufferedWriter bw, ShelterReportData reportData) throws IOException {
         bw.newLine();
-        bw.write("Invalid Rows: " + String.join(", ", reportData.importResult().skippedRows().toString()));
+        bw.write("Invalid Rows: " + String.join(", ", reportData.importResult().skippedRows().stream()
+                .map(String::valueOf)
+                .toList()
+        ));
     }
 }
