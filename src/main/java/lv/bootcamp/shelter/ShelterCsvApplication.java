@@ -8,6 +8,7 @@ import lv.bootcamp.shelter.service.data.ShelterReportData;
 
 import java.io.IOException;
 import java.nio.file.Path;
+import java.util.List;
 
 public class ShelterCsvApplication {
 
@@ -20,7 +21,7 @@ public class ShelterCsvApplication {
         ReportExportService reportExportService = new ReportExportService();
 
         ImportResult importResult = importService.importAnimals(inputPath);
-        ShelterReportData reportData = analyticsService.buildReportData(importResult);
-        reportExportService.writeReport(outputPath, reportData);
+        List<ShelterReportData> reportData = analyticsService.buildReportData(importResult);
+        reportExportService.writeReport(reportData);
     }
 }

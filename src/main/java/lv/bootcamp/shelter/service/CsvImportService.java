@@ -73,6 +73,7 @@ public class CsvImportService {
                 }
 
                 boolean vaccinated = Boolean.parseBoolean(parts[3].trim());
+
                 LocalDate intakeDate;
                 try {
                     intakeDate = LocalDate.parse(parts[4].trim(), DateTimeFormatter.ofPattern("dd.MM.yyyy"));
@@ -90,14 +91,6 @@ public class CsvImportService {
         } catch (FileNotFoundException e) {
             throw new RuntimeException(e);
         }
-        // TODO Step 1:
-        // 1) Read intake.csv with UTF-8. done
-        // 2) Skip header row. done
-        // 3) Skip malformed rows and log warnings. done
-        // 4) Allow blank age as unknown (null), but reject non-numeric age values. done
-        // 5) Parse intakeDate using DateTimeFormatter. done
-        // 6) Map each row to Animal object. done
-
         return new ImportResult(allAnimals, skippedCount, skippedRows);
     }
 }

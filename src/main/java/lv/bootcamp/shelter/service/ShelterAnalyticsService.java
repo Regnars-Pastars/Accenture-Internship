@@ -7,13 +7,10 @@ import lv.bootcamp.shelter.service.data.ShelterReportData;
 import java.util.*;
 import java.util.stream.Collectors;
 public class ShelterAnalyticsService {
-// in total there are these values: name, age, species, vaccinated, intakeDate,
-    public ShelterReportData buildReportData(ImportResult importResult) {
+    public List<ShelterReportData> buildReportData(ImportResult importResult) {
 
+        List<ShelterReportData> result = new ArrayList<>();
         List<Animal> allAnimals = importResult.allAnimals();
-        allAnimals.sort(Comparator.comparing(Animal::getName));
-        allAnimals.sort(Comparator.comparing(Animal::getAge));
-        allAnimals.sort(Comparator.comparing(Animal::getIntakeDate));
 
         Set<String> uniqueSpecies = allAnimals.stream()
                 .map(Animal::getSpecies)
@@ -23,21 +20,18 @@ public class ShelterAnalyticsService {
         Map<String, List<Animal>> animalsBySpecies = allAnimals.stream()
                 .collect(Collectors.groupingBy(Animal::getSpecies, TreeMap::new, Collectors.toCollection(ArrayList::new)));
 
-        List<String> animalsNeedingVetInput = new ArrayList<>();
+        List<Animal> animalsNeedingVetInput = allAnimals.stream()
+                .filter(animal -> animal.getOptionalAge().isEmpty())
+                .sorted(Comparator.comparing(Animal::getSpecies))
+                .toList();
 
-        // TODO Step 2:
-        // Fill all collections:
-        // - allAnimals (already available from import)
-        // - uniqueSpecies
-        // - animalsBySpecies
-        // - animalsNeedingVetInput with format name(species)
+        TreeMap<String, String> vaccinatedPerSpecie = allAnimals.stream()
+                .collect(Collectors.groupingBy(Animal::getSpecies, TreeMap::new, Collectors.collectingAndThen(Collectors.partitioningBy(Animal::isVaccinated, Collectors.counting()), counts -> counts.getOrDefault(true, 0L) + "/" + counts.getOrDefault(false, 0L))));
 
-        // TODO Step 3:
-        // Add necessary fields to ShelterReportData
-        // Use stream pipelines for:
-        // - vaccinated vs unvaccinated counts per species
-        // - oldest animal per species (excluding unknown ages)
-
-        return new ShelterReportData(importResult);
+        Map<String, Animal> oldestAnimalPerSpecie = allAnimals.stream()
+                .filter(animal -> animal.getOptionalAge().isPresent())
+                .collect(Collectors.groupingBy(Animal::getSpecies, TreeMap::new, Collectors.collectingAndThen(Collectors.maxBy(Comparator.comparing(animal -> animal.getOptionalAge().orElseThrow())), Optional::orElseThrow)));
+        result.add(new ShelterReportData(importResult, uniqueSpecies, animalsBySpecies, animalsNeedingVetInput, vaccinatedPerSpecie, oldestAnimalPerSpecie));
+        return result;
     }
 }
