@@ -14,7 +14,7 @@ import java.nio.file.Paths;
 import java.util.List;
 import java.util.Optional;
 
-import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
+import static org.assertj.core.api.Assertions.assertThat;
 
 /**
  * Task 5: Nested test classes for CSV parsing
@@ -157,17 +157,18 @@ class AnimalCsvParserTest {
         @Test
         @DisplayName("parses valid rows and counts skipped rows")
         void shouldParseFileAndCountSkipped() throws IOException {
-            Path file = Files.createTempFile("test-intake", ".csv");
+            Path tempFile = Files.createTempFile("test-intake", ".csv");
             String content = """
-                    """
-            Files.writeString(file, content,  StandardCharsets.UTF_8);
-            // TODO: Create a temp file with a header + 3 valid rows + 1 malformed row
-            //   Hint: Path tempFile = Files.createTempFile("test-intake", ".csv");
-            //         Files.writeString(tempFile, content, StandardCharsets.UTF_8);
-            // TODO: Call parser.parseFile(tempFile)
-            // TODO: Assert result.animals() has size 3
-            // TODO: Assert result.skippedRows() == 1
-            // TODO: Clean up: Files.deleteIfExists(tempFile)
+                    name,species,age,vaccinated,intakeDate
+                    Buddy,Dog,3,true,2026-01-15,
+                    Luna,Cat,1,true,2026-01-12,
+                    Max,Dog,4,false,2026-01-10,
+                    Lily,Cat,noAge,true,2026-01-03,"""; //malformed row "noAge"
+            Files.writeString(tempFile, content,  StandardCharsets.UTF_8);
+            var result = parser.parseFile(tempFile);
+            assertThat(result.animals()).hasSize(3);
+            assertThat(result.skippedRows()).isEqualTo(1);
+            Files.deleteIfExists(tempFile);
         }
 
         @Test
